@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plant Collection</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8faf8;
+            color: #222;
+        }
+
+        /* MAIN TITLE */
+
+        .main-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 42px;
+            color: #1b5e3b;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-top: 10px;
+            color: #777;
+            font-size: 16px;
+        }
+
+        /* MAIN CONTAINER */
+
+        .collection {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: 1fr 1.1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        /* LEFT AND RIGHT CARDS */
+
+        .side-card {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .side-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .side-card h2 {
+            margin-top: 25px;
+            font-size: 25px;
+            color: #222;
+        }
+
+        .side-card p {
+            margin-top: 15px;
+            line-height: 1.6;
+            color: #777;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #1b9b5b;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* CENTER MOBILE */
+
+        .phone {
+            width: 310px;
+            height: 600px;
+            background: white;
+            border: 7px solid #222;
+            border-radius: 45px;
+            margin: auto;
+            padding: 18px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        /* PHONE TOP */
+
+        .phone-top {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 12px;
+            color: #555;
+        }
+
+        /* PHONE BANNER */
+
+        .phone-banner {
+            background: #43b878;
+            border-radius: 20px;
+            padding: 18px;
+            color: white;
+        }
+
+        .phone-banner h2 {
+            font-size: 22px;
+        }
+
+        .phone-banner p {
+            font-size: 12px;
+            margin-top: 6px;
+        }
+
+        .phone-banner img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 12px;
+        }
+
+        /* CATEGORIES */
+
+        .phone h3 {
+            margin-top: 22px;
+            margin-bottom: 12px;
+            color: #222;
+        }
+
+        .categories {
+            display: flex;
+            gap: 8px;
+        }
+
+        .category {
+            background: #e7f6ec;
+            color: #237247;
+            padding: 8px 11px;
+            border-radius: 15px;
+            font-size: 11px;
+        }
+
+        /* POPULAR PLANTS */
+
+        .plants {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .plant {
+            background: #f5f8f5;
+            padding: 8px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .plant img {
+            width: 100%;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .plant p {
+            font-size: 11px;
+            margin-top: 5px;
+            color: #555;
+        }
+
+        /* RIGHT RATING */
+
+        .rating {
+            margin-top: 18px;
+            color: #d59b00;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            margin: 20px 0 40px;
+            color: #777;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .collection {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .phone {
+                order: -1;
+            }
+
+            .main-title {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- TITLE -->
+
+    <h1 class="main-title">
+        🌿 Plant Collection
+    </h1>
+
+    <p class="subtitle">
+        Discover beautiful plants and learn how to care for them
+    </p>
+
+
+    <!-- THREE SECTION -->
+
+    <div class="collection">
+
+
+        <!-- LEFT CARD -->
+
+        <div class="side-card">
+
+            <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=600&q=80">
+
+            <h2>
+                Latest Plant Collection
+            </h2>
+
+            <p>
+                Discover beautiful and healthy plants
+                for your home, garden and everyday life.
+            </p>
+
+            <button class="button">
+                Explore Now
+            </button>
+
+        </div>
+
+
+        <!-- CENTER MOBILE -->
+
+        <div class="phone">
+
+            <div class="phone-top">
+                <span>9:41</span>
+                <span>•••</span>
+            </div>
+
+
+            <!-- BANNER -->
+
+            <div class="phone-banner">
+
+                <h2>
+                    Plant Care 🌱
+                </h2>
+
+                <p>
+                    Find the perfect plant for you
+                </p>
+
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=600&q=80">
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+
+            <h3>
+                Categories
+            </h3>
+
+            <div class="categories">
+
+                <div class="category">
+                    🌸 Flower
+                </div>
+
+                <div class="category">
+                    🪴 Indoor
+                </div>
+
+                <div class="category">
+                    🌿 Herbal
+                </div>
+
+            </div>
+
+
+            <!-- POPULAR PLANTS -->
+
+            <h3>
+                Popular Plants
+            </h3>
+
+            <div class="plants">
+
+                <div class="plant">
+
+                    <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=300&q=80">
+
+                    <p>
+                        🌹 Rose
+                    </p>
+
+                </div>
+
+
+                <div class="plant">
+
+                    <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=300&q=80">
+
+                    <p>
+                        🌿 Aloe Vera
+                    </p>
+
+                </div>
+
+
+                <div class="plant">
+
+                    <img src="https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?auto=format&fit=crop&w=300&q=80">
+
+                    <p>
+                        🌱 Money Plant
+                    </p>
+
+                </div>
+
+
+                <div class="plant">
+
+                    <img src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=300&q=80">
+
+                    <p>
+                        🌵 Cactus
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT CARD -->
+
+        <div class="side-card">
+
+            <h2>
+                The Perfect Plant
+            </h2>
+
+            <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80">
+
+            <p>
+                Beautiful, healthy and easy-to-care
+                plants for your home and garden.
+            </p>
+
+            <div class="rating">
+                ⭐ 4.8 Rating
+            </div>
+
+            <button class="button">
+                View Plant
+            </button>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        🌿 Plant Care © 2026
+    </footer>
+
+
+</body>
+</html>
